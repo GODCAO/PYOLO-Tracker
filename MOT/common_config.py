@@ -14,7 +14,7 @@ frame_rate = 30
 model_path = (
     ''
 )
-# tracker_config = 'botsort.yaml'
+tracker_config = 'botsort.yaml'
 # # bytetrack  botsort
 
 # ===== TrackEval =====
