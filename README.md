@@ -1,9 +1,9 @@
-# CLD-YOLO-Tracker
+# PYOLO-Tracker
 
 
 # Bash
 ``` python
-git clone https://github.com/GODCAO/CLD-YOLO-Tracker.git
+git clone https://github.com/GODCAO/PYOLO-Tracker.git
 conda create -n cldtrack python=3.11 
 conda activate cldtrack 
 pip install -r requirements.txt
@@ -18,11 +18,11 @@ from ultralytics import YOLO, RTDETR
 import os 
 
 if __name__ == '__main__': 
-  model = YOLO('CLD-YOLO.yaml') 
+  model = YOLO('PYOLO.yaml') 
   results = model.train(
     data='datasets path',  # datasets path
     epochs=200, 
-    batch=16, 
+    batch=32, 
     imgsz=640, 
     scale=0.5, 
     mosaic=1.0, 
@@ -49,5 +49,5 @@ if __name__ == "__main__":
 ``` python
 cd /MOT
 The parameter settings are located in the common_config.py. 
-Run yolo-ocsort.py
+Run yolo_Tracker.py
 ``` 
